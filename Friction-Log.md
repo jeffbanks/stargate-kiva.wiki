@@ -1,4 +1,3 @@
-## Friction Log
 Any impressions, blockages, or annoyances.  Reference any submitted bugs/issues (no need to duplicate).
 
 1. Documentation issue.
